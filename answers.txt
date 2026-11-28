@@ -1,0 +1,11 @@
+assignment 2 Answers
+Lab 5 C Examples Explanation:
+   process_creation.c: Demonstrates process creation using fork(). It calls fork() to create a child process. fork() returns 0 to the child process and the child's PID to the parent process. Both print their respective PIDs using getpid().
+   file1.c & file2.c: Demonstrates multi-file C program structure and linking. file1.c defines the function hello(), while file2.c declares hello() and calls it within main().
+   simple_program.c: A minimal program compiled to observe dynamic library dependencies loaded at runtime using ldd.
+
+Job of the Linker:
+   The linker combines translated object files (.o) and external dynamic/static libraries into a single executable file. It resolves symbolic references across different source files (e.g., connecting the call to hello() in file2.c with its definition in file1.c).
+
+Job of the Loader:
+   The loader is an OS utility that loads an executable binary file from the disk into primary memory (RAM) for execution. It prepares the memory space, sets up stacks/heaps, and links dynamic shared libraries (such as libc.so) before jumping to the program's entry point.
