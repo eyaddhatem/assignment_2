@@ -24,10 +24,6 @@ Requirements: `gcc`, `make`, and Linux.
 
 The compiled binaries `process_creation` and `simple_program` are already in the repo; `make clean && make` rebuilds them.
 
-## Note
-
-`process_creation.c` is not in the repo yet, so `make` stops at that target until the source is added. The other targets build from the included sources.
-
 ## License
 
 MIT - see [LICENSE](LICENSE).
